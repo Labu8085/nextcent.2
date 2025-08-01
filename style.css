@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+:root{
+}
+  
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    font-family: var(--font-family);
+}
+.container{
+    max-width: 1152px;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+} 
+ .btn-lg{
+    padding: 14px 32px;
+
+ }
+
+ .btn-sm{
+    padding: 10px 20px;
+
+ } 
+ .btn{
+    background-color: var(--brand-primary);
+     border-radius: 6px;
+     display: inline-block;
+     
+font-weight: 500;
+font-size: 14px;
+line-height: 143%;
+text-align: center;
+color: var(--neutral-white);
+text-decoration: none;
+
+ }
+ logbtn{
+    background-color: var(--brand-primary)
+    
+ }
+/*  navbar starts */
+nav{
+    padding: 20 0;
+}
+
+nav .logo{
+    width: 20%;
+}
+nav .menu{
+    
+    width: 60%;
+    text-align: center;
+}
+nav .menu  a{
+ text-decoration: none;  
+font-weight: 500;
+font-size: 16px;
+line-height: 150%;
+color: #18191f;
+margin:  025px;
+
+    
+
+
+}
+nav .athubtn{
+    text-decoration: none;
+    text-align: right;
+    width: 20%;
+
+    /* navbar end */
+    
+}
+
+
+
